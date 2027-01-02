@@ -1,4 +1,0 @@
-[codespell]
-skip = .git,*.pdf,*.svg,package-lock.json,cspell.json,prism.js
-# Varian - a format of data
-ignore-words-list = varian
